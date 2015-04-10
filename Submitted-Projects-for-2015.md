@@ -1,0 +1,7 @@
+1. Ruby Object Mapper (@rom_rb)  
+2. Lotus (@lotus_rb)  
+3. Open Source Event Manager (project mentor: @henne)  
+4. Bundler (@bundlerio)  
+5. Official Ruby Documentation (project mentor: @_zzak)  
+6. Diaspora* (@joindiaspora)  
+7. At a happy place (project mentor: @jainrishi15)  
